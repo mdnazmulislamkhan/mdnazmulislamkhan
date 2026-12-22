@@ -1,0 +1,17 @@
+# Hi, I'm Nazmul
+
+I'm a student in Dhaka, Bangladesh. I run short-video channels for US audiences, and I build small tools that take the repetitive work out of making them.
+
+## What I'm working on
+
+- AI agent skills for scripts and captions
+- Automation for video creators
+- Learning data science and web development
+
+## Projects
+
+| Project | What it does |
+|---|---|
+| [creator-agent-skills](https://github.com/mdnazmulislamkhan/creator-agent-skills) | Skills that help AI agents write voiceover scripts that sound human, plus captions and hashtags |
+
+Found a bug or want a feature? Open an issue on the project and I'll take a look.

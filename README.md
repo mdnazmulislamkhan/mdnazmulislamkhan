@@ -12,6 +12,7 @@ I'm a student in Dhaka, Bangladesh. I run short-video channels for US audiences,
 
 | Project | What it does |
 |---|---|
+| [stale-snippets](https://github.com/mdnazmulislamkhan/stale-snippets) | Finds code examples in docs and agent skills that no longer match the npm packages they use (JavaScript) |
 | [tts-script-lint](https://github.com/mdnazmulislamkhan/tts-script-lint) | Finds and fixes the parts of a voiceover script that make an AI voice stumble (Python) |
 | [creator-agent-skills](https://github.com/mdnazmulislamkhan/creator-agent-skills) | Skills that help AI agents write voiceover scripts that sound human, plus captions and hashtags |
 

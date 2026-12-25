@@ -12,6 +12,7 @@ I'm a student in Dhaka, Bangladesh. I run short-video channels for US audiences,
 
 | Project | What it does |
 |---|---|
+| [lockfile-hosts](https://github.com/mdnazmulislamkhan/lockfile-hosts) | Lists the network hosts a dependency install needs, so a sandbox or CI allowlist does not break it (Python) |
 | [mlflow-relocate](https://github.com/mdnazmulislamkhan/mlflow-relocate) | Repairs the artifact paths in an MLflow store after its folder was moved or copied to another computer (Python) |
 | [stale-snippets](https://github.com/mdnazmulislamkhan/stale-snippets) | Finds code examples in docs and agent skills that no longer match the npm packages they use (JavaScript) |
 | [tts-script-lint](https://github.com/mdnazmulislamkhan/tts-script-lint) | Finds and fixes the parts of a voiceover script that make an AI voice stumble (Python) |

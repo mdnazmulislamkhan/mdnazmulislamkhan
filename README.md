@@ -12,8 +12,8 @@ I'm a student in Dhaka, Bangladesh. I run short-video channels for US audiences,
 
 | Project | What it does |
 |---|---|
+| [sarif-lockline](https://github.com/mdnazmulislamkhan/sarif-lockline) | Adds the real lockfile line to OSV-Scanner and Grype results, so GitHub security alerts open at the right place (Python) |
 | [issue-claims](https://github.com/mdnazmulislamkhan/issue-claims) | Finds docs and comments that call a GitHub issue open when it is closed, or fixed when it is not (Python) |
-| [adr-renumber](https://github.com/mdnazmulislamkhan/adr-renumber) | Fixes ADRs and specs that got the same number on parallel branches, and the citations that point at them (JavaScript) |
 | [silent-green](https://github.com/mdnazmulislamkhan/silent-green) | Fails a CI job when Claude Code ended green but never posted its review or finished its work (JavaScript) |
 | [lockfile-hosts](https://github.com/mdnazmulislamkhan/lockfile-hosts) | Lists the network hosts a dependency install needs, so a sandbox or CI allowlist does not break it (Python) |
 | [mlflow-relocate](https://github.com/mdnazmulislamkhan/mlflow-relocate) | Repairs the artifact paths in an MLflow store after its folder was moved or copied to another computer (Python) |
